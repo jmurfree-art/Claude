@@ -102,6 +102,7 @@ def chat(model, system, user, num_ctx, num_predict, temperature, timeout):
     resp = api("/api/chat", {
         "model": model,
         "stream": False,
+        "think": False,  # disable extended thinking for Qwen3/Gemma4; ignored by others
         "messages": [{"role": "system", "content": system},
                      {"role": "user", "content": user}],
         "options": {"num_ctx": num_ctx, "num_predict": num_predict,
