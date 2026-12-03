@@ -1,0 +1,5 @@
+{
+  "env": {
+    "LOCAL_LLM_MODEL": "qwen3.6:35b"
+  }
+}
